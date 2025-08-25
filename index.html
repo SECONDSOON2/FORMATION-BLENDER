@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formations Blender Pro</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: 'Roboto', sans-serif;
+    margin:0;
+    padding:0;
+    background: linear-gradient(to right, #e0f7fa, #ffffff);
+  }
+
+  header {
+    background: #00bcd4;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    position: relative;
+  }
+  header img {
+    width: 60px;
+    position: absolute;
+    left: 20px;
+    top: 20px;
+  }
+  header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+  }
+  header p {
+    margin-top: 8px;
+    font-size: 1rem;
+  }
+
+  .container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+  }
+
+  .formation {
+    display: flex;
+    flex-wrap: wrap;
+    background: white;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .formation:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+  }
+  .formation img {
+    width: 250px;
+    object-fit: cover;
+    transition: transform 0.3s;
+  }
+  .formation:hover img {
+    transform: scale(1.05);
+  }
+
+  .formation-content {
+    flex: 1;
+    padding: 25px 20px;
+  }
+  .formation-content h2 {
+    color: #007c91;
+    margin-top: 0;
+    font-size: 1.5rem;
+  }
+  .formation-content p {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .prix {
+    font-weight: bold;
+    color: green;
+    margin: 15px 0;
+    font-size: 1.2rem;
+  }
+  button {
+    background: #00bcd4;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.2s, transform 0.2s;
+  }
+  button:hover {
+    background: #0097a7;
+    transform: scale(1.05);
+  }
+
+  .bonus {
+    text-align: center;
+    font-weight: bold;
+    color: #e67e22;
+    margin-top: 40px;
+    font-size: 1.3rem;
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+  }
+
+  @media (max-width: 768px) {
+    .formation {
+      flex-direction: column;
+      text-align: center;
+    }
+    .formation img {
+      width: 100%;
+    }
+    button { width: 100%; margin-top: 15px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="https://img.icons8.com/ios-filled/50/ffffff/blender.png" alt="Logo Blender">
+  <h1>Formations Blender Débutants</h1>
+  <p>Sans frais supplémentaires - Paiement via Orange Money</p>
+</header>
+
+<div class="container">
+
+  <div class="formation">
+    <img src="https://img.icons8.com/fluency/250/000000/cube.png" alt="Découverte Blender">
+    <div class="formation-content">
+      <h2>Découverte de Blender</h2>
+      <p>Apprends à naviguer dans Blender, extruder et agrandir des objets, déplacer la caméra et ajouter des objets simples.</p>
+      <p class="prix">Prix : 20 000 GNF</p>
+      <button onclick="commander()">Commander via WhatsApp</button>
+    </div>
+  </div>
+
+  <div class="formation">
+    <img src="https://img.icons8.com/fluency/250/000000/3d-cube.png" alt="Créer scène simple">
+    <div class="formation-content">
+      <h2>Créer une scène simple</h2>
+      <p>Mets en pratique les bases en créant une scène simple (ex : un verre ou un objet facile).</p>
+      <p class="prix">Prix : 25 000 GNF</p>
+      <button onclick="commander()">Commander via WhatsApp</button>
+    </div>
+  </div>
+
+  <div class="formation">
+    <img src="https://img.icons8.com/fluency/250/000000/water.png" alt="Simulations">
+    <div class="formation-content">
+      <h2>Modélisation facile + petites simulations</h2>
+      <p>Apprends la modélisation simple et des petites simulations comme l’eau et le tissu.</p>
+      <p class="prix">Prix : 30 000 GNF</p>
+      <button onclick="commander()">Commander via WhatsApp</button>
+    </div>
+  </div>
+
+  <div class="formation">
+    <img src="https://img.icons8.com/fluency/250/000000/animation.png" alt="Animation">
+    <div class="formation-content">
+      <h2>Animation basique de personnages</h2>
+      <p>Anime des personnages avec des mouvements simples et progressifs.</p>
+      <p class="prix">Prix : 35 000 GNF</p>
+      <button onclick="commander()">Commander via WhatsApp</button>
+    </div>
+  </div>
+
+  <p class="bonus">✨ Bonus exclusif : Chaque acheteur reçoit un rendu gratuit et personnalisé !</p>
+
+</div>
+
+<script>
+  function commander() {
+    window.open('https://wa.me/626112305?text=Bonjour,%20je%20veux%20acheter%20une%20formation%20Blender', '_blank');
+  }
+</script>
+
+</body>
+</html>
